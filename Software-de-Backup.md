@@ -2,6 +2,7 @@
 
 **Software**
 
+[Veeam Backup ](https://infob.com.br/qual-o-melhor-software-de-backup-para-servidores/) <br>
 [Windows Server Backup](https://infob.com.br/qual-o-melhor-software-de-backup-para-servidores/) <br>
 [Bacula](https://infob.com.br/qual-o-melhor-software-de-backup-para-servidores/) <br>
 

@@ -2,6 +2,9 @@
 
 **Software**
 
+[Windows Server Backup](https://infob.com.br/qual-o-melhor-software-de-backup-para-servidores/) <br>
+[Bacula](https://infob.com.br/qual-o-melhor-software-de-backup-para-servidores/) <br>
+
 **Artigos**
 
 1 - [10 programas gratuitos de backup para Windows](https://www.softdownload.com.br/10-programas-gratuitos-backup-arquivos-windows.html) <br>

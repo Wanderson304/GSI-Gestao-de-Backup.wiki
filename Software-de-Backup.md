@@ -5,6 +5,7 @@
 [Veeam Backup ](https://infob.com.br/qual-o-melhor-software-de-backup-para-servidores/) <br>
 [Windows Server Backup](https://infob.com.br/qual-o-melhor-software-de-backup-para-servidores/) <br>
 [Bacula](https://infob.com.br/qual-o-melhor-software-de-backup-para-servidores/) <br>
+[Backup Exec](https://www.veritas.com/pt/br/protection/backup-exec) <br>
 
 **Artigos**
 

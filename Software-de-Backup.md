@@ -7,7 +7,7 @@
 [NetBackup](https://www.veritas.com/pt/br/protection/netbackup) <br>
 [Backup Exec](https://www.veritas.com/pt/br/protection/backup-exec) <br>
 [Bacula](https://infob.com.br/qual-o-melhor-software-de-backup-para-servidores/) <br>
-
+[QNAP Backup](https://www.youtube.com/watch?v=lq5q65FO5qs&list=PLPWVlvZIEVbnieqU20e3QSt6iPVBfLQZ5) - [[TOP E GRATUITO]]<br>
 
 **Artigos**
 
